@@ -1,0 +1,11 @@
+﻿File,Column,IndicativeType,Example,Description
+raw_sensors.csv,SensorID,Text, CAP-01 ,To be specified according to the business context
+raw_sensors.csv,Timestamp,Text,01/04/2026 06:00,To be specified according to the business context
+raw_sensors.csv,MeasureType,Text,Temperature ,To be specified according to the business context
+raw_sensors.csv,RawValue,Text,,To be specified according to the business context
+raw_sensors.csv,DeclaredUnit,Text,°C,To be specified according to the business context
+raw_sensors.csv,Site,Text,North,To be specified according to the business context
+quality_rules.csv,MeasureType,Text,Temperature,To be specified according to the business context
+quality_rules.csv,MinThreshold,Number,20,To be specified according to the business context
+quality_rules.csv,MaxThreshold,Number,110,To be specified according to the business context
+quality_rules.csv,Unit,Text,°C,To be specified according to the business context

@@ -1,0 +1,426 @@
+﻿SensorID,Timestamp,MeasureType,RawValue,DeclaredUnit,Site
+ CAP-01 ,01/04/2026 06:00,Temperature ,,°C,North
+ CAP-01 ,01/04/2026 06:00,Temperature ,,°C,North
+CAP-02,01/04/2026 06:15,Pressure,"2,96 bar",bar,Center
+CAP-03,01/04/2026 06:30,Flow rate,"29,79 m3/h",m3/h,South
+CAP-04,01/04/2026 06:45,Temperature,"29,78 °C",°C,North
+CAP-05,01/04/2026 07:00,Pressure,"6,86 bar",bar,Center
+CAP-06,01/04/2026 07:15,Flow rate,"119,62 m3/h",m3/h,South
+CAP-07,01/04/2026 07:30,Temperature,"96,02 °C",°C,North
+CAP-08,01/04/2026 07:45,Pressure,"2,68 bar",bar,Center
+CAP-09,01/04/2026 08:00,Flow rate,"129,90 m3/h",m3/h,South
+CAP-10,01/04/2026 08:15,Temperature,"73,12 °C",°C,North
+CAP-01,01/04/2026 08:30,Pressure,"7,41 bar",bar,Center
+CAP-02,01/04/2026 08:45,Flow rate,"100,88 m3/h",m3/h,South
+CAP-03,01/04/2026 09:00,Temperature,"80,09 °C",°C,North
+CAP-04,01/04/2026 09:15,Pressure,"4,62 bar",bar,Center
+CAP-05,01/04/2026 09:30,Flow rate,"133,86 m3/h",m3/h,South
+CAP-06,01/04/2026 09:45,Temperature,"82,60 °C",°C,North
+CAP-07,01/04/2026 10:00,Pressure,"7,77 bar",bar,Center
+ CAP-08 ,01/04/2026 10:15,Flow rate,"90,98 m3/h",m3/h,South
+CAP-09,01/04/2026 10:30,Temperature,"63,48 °C",°C,North
+CAP-10,01/04/2026 10:45,Pressure,"7,06 bar",bar,Center
+CAP-01,01/04/2026 11:00,Flow rate,"75,16 m3/h",m3/h,South
+CAP-02,01/04/2026 11:15,Temperature,"26,25 °C",°C,North
+CAP-03,01/04/2026 11:30,Pressure,"4,62 bar",bar,Center
+CAP-04,01/04/2026 11:45,Flow rate,"97,56 m3/h",m3/h,South
+CAP-05,01/04/2026 12:00,Temperature,"45,87 °C",°C,North
+CAP-06,01/04/2026 12:15,Pressure,"3,78 bar",bar,Center
+CAP-07,01/04/2026 12:30,Flow rate,"113,91 m3/h",m3/h,South
+CAP-08,01/04/2026 12:45,Temperature,"82,78 °C",°C,North
+CAP-09,01/04/2026 13:00,Pressure,"6,01 bar",bar,Center
+CAP-10,01/04/2026 13:15,Flow rate ,"112,15 m3/h",m3/h,South
+CAP-01,01/04/2026 13:30,Temperature,"21,53 °C",°C,North
+CAP-02,01/04/2026 13:45,Pressure,"2,44 bar",bar,Center
+CAP-03,01/04/2026 14:00,Flow rate,"22,93 m3/h",m3/h,South
+CAP-04,01/04/2026 14:15,Temperature,"63,71 °C",°C,North
+ CAP-05 ,01/04/2026 14:30,Pressure,"3,94 bar",bar,Center
+CAP-06,01/04/2026 14:45,Flow rate,"117,56 m3/h",m3/h,South
+CAP-07,01/04/2026 15:00,Temperature,"39,79 °C",°C,North
+CAP-08,01/04/2026 15:15,Pressure,"5,33 bar",bar,Center
+CAP-09,01/04/2026 15:30,Flow rate,"31,14 m3/h",m3/h,South
+CAP-10,01/04/2026 15:45,Temperature,"51,04 °C",°C,North
+CAP-01,01/04/2026 16:00,Pressure,"1,80 bar",bar,Center
+CAP-02,01/04/2026 16:15,Flow rate,"22,35 m3/h",m3/h,South
+CAP-03,01/04/2026 16:30,Temperature,"81,83 °C",°C,North
+CAP-04,01/04/2026 16:45,Pressure,"1,86 bar",bar,Center
+CAP-05,01/04/2026 17:00,Flow rate,"98,70 m3/h",m3/h,South
+CAP-06,01/04/2026 17:15,Temperature,"33,47 °C",°C,North
+CAP-07,01/04/2026 17:30,Pressure,"3,33 bar",bar,Center
+CAP-08,01/04/2026 17:45,Flow rate,,m3/h,South
+CAP-09,01/04/2026 18:00,Temperature,"87,62 °C",°C,North
+CAP-10,01/04/2026 18:15,Pressure,"6,61 bar",bar,Center
+CAP-01,01/04/2026 18:30,Flow rate,"76,98 m3/h",m3/h,South
+ CAP-02 ,01/04/2026 18:45,Temperature,"46,57 °C",°C,North
+CAP-03,01/04/2026 19:00,Pressure,"1,82 bar",bar,Center
+CAP-04,01/04/2026 19:15,Flow rate,"91,80 m3/h",m3/h,South
+CAP-05,01/04/2026 19:30,Temperature,"82,97 °C",°C,North
+CAP-06,01/04/2026 19:45,Pressure,"6,56 bar",bar,Center
+CAP-07,01/04/2026 20:00,Flow rate,"44,29 m3/h",m3/h,South
+CAP-08,01/04/2026 20:15,Temperature,"91,78 °C",°C,North
+CAP-09,01/04/2026 20:30,Pressure ,"7,57 bar",bar,Center
+CAP-10,01/04/2026 20:45,Flow rate,"122,11 m3/h",m3/h,South
+CAP-01,01/04/2026 21:00,Temperature,"106,54 °C",°C,North
+CAP-02,01/04/2026 21:15,Pressure,ERROR,bar,Center
+CAP-03,01/04/2026 21:30,Flow rate,"51,51 m3/h",m3/h,South
+CAP-04,01/04/2026 21:45,Temperature,"46,10 °C",°C,North
+CAP-05,01/04/2026 22:00,Pressure,"7,29 bar",bar,Center
+CAP-06,01/04/2026 22:15,Flow rate,"130,60 m3/h",m3/h,South
+CAP-07,01/04/2026 22:30,Temperature,"41,46 °C",°C,North
+CAP-08,01/04/2026 22:45,Pressure,"6,55 bar",bar,Center
+ CAP-09 ,01/04/2026 23:00,Flow rate,"39,33 m3/h",m3/h,South
+CAP-10,01/04/2026 23:15,Temperature,"91,10 °C",°C,North
+CAP-01,01/04/2026 23:30,Pressure,"3,98 bar",bar,Center
+CAP-02,01/04/2026 23:45,Flow rate,"20,91 m3/h",m3/h,South
+CAP-03,02/04/2026 00:00,Temperature,"75,87 °C",°C,North
+CAP-04,02/04/2026 00:15,Pressure,19.2 bar,bar,Center
+CAP-05,02/04/2026 00:30,Flow rate,"56,55 m3/h",m3/h,South
+CAP-06,02/04/2026 00:45,Temperature,"36,11 °C",°C,North
+CAP-07,02/04/2026 01:00,Pressure,"2,05 bar",bar,Center
+CAP-08,02/04/2026 01:15,Flow rate,"136,62 m3/h",m3/h,South
+CAP-09,02/04/2026 01:30,Temperature,"94,34 °C",°C,North
+CAP-10,02/04/2026 01:45,Pressure,"1,95 bar",bar,Center
+CAP-01,02/04/2026 02:00,Flow rate,"37,32 m3/h",m3/h,South
+CAP-02,02/04/2026 02:15,Temperature,"102,23 °C",°C,North
+CAP-03,02/04/2026 02:30,Pressure,"4,17 bar",bar,Center
+CAP-04,02/04/2026 02:45,Flow rate,"143,09 m3/h",m3/h,South
+CAP-05,02/04/2026 03:00,Temperature,"33,46 °C",°C,North
+ CAP-06 ,02/04/2026 03:15,Pressure,"4,26 bar",bar,Center
+CAP-07,02/04/2026 03:30,Flow rate,"60,02 m3/h",m3/h,South
+CAP-08,02/04/2026 03:45,Temperature ,"67,57 °C",°C,North
+CAP-09,02/04/2026 04:00,Pressure,"7,50 bar",bar,Center
+CAP-10,02/04/2026 04:15,Flow rate,"79,94 m3/h",m3/h,South
+CAP-10,02/04/2026 04:15,Flow rate,"79,94 m3/h",m3/h,South
+CAP-01,02/04/2026 04:30,Temperature,"79,94 °C",°C,North
+CAP-02,02/04/2026 04:45,Pressure,"5,54 bar",bar,Center
+CAP-03,02/04/2026 05:00,Flow rate,"130,95 m3/h",m3/h,South
+CAP-04,02/04/2026 05:15,Temperature,"38,19 °C",°C,North
+CAP-05,02/04/2026 05:30,Pressure,,bar,Center
+CAP-06,02/04/2026 05:45,Flow rate,"149,87 m3/h",m3/h,South
+CAP-07,02/04/2026 06:00,Temperature,"63,12 °C",°C,North
+CAP-08,02/04/2026 06:15,Pressure,"5,33 bar",bar,Center
+CAP-09,02/04/2026 06:30,Flow rate,"139,60 m3/h",m3/h,South
+CAP-10,02/04/2026 06:45,Temperature,"77,35 °C",°C,North
+CAP-01,02/04/2026 07:00,Pressure,"3,34 bar",bar,Center
+CAP-02,02/04/2026 07:15,Flow rate,"26,04 m3/h",m3/h,South
+ CAP-03 ,02/04/2026 07:30,Temperature,"56,45 °C",°C,North
+CAP-04,02/04/2026 07:45,Pressure,"1,78 bar",bar,Center
+CAP-05,02/04/2026 08:00,Flow rate,"51,11 m3/h",m3/h,South
+CAP-06,02/04/2026 08:15,Temperature,"33,93 °C",°C,North
+CAP-07,02/04/2026 08:30,Pressure,"2,50 bar",bar,Center
+CAP-08,02/04/2026 08:45,Flow rate,"22,59 m3/h",m3/h,South
+CAP-09,02/04/2026 09:00,Temperature,"75,36 °C",°C,North
+CAP-10,02/04/2026 09:15,Pressure,"5,08 bar",bar,Center
+CAP-01,02/04/2026 09:30,Flow rate,"154,63 m3/h",m3/h,South
+CAP-02,02/04/2026 09:45,Temperature,"44,58 °C",°C,North
+CAP-03,02/04/2026 10:00,Pressure,"4,53 bar",bar,Center
+CAP-04,02/04/2026 10:15,Flow rate,"140,12 m3/h",m3/h,South
+CAP-05,02/04/2026 10:30,Temperature,"77,54 °C",°C,North
+CAP-06,02/04/2026 10:45,Pressure,"2,56 bar",bar,Center
+CAP-07,02/04/2026 11:00,Flow rate ,"91,92 m3/h",m3/h,South
+CAP-08,02/04/2026 11:15,Temperature,"79,86 °C",°C,North
+CAP-09,02/04/2026 11:30,Pressure,"3,48 bar",bar,Center
+ CAP-10 ,02/04/2026 11:45,Flow rate,"77,92 m3/h",m3/h,South
+CAP-01,02/04/2026 12:00,Temperature,"64,88 °C",°C,North
+CAP-02,02/04/2026 12:15,Pressure,"6,88 bar",bar,Center
+CAP-03,02/04/2026 12:30,Flow rate,ERROR,m3/h,South
+CAP-04,02/04/2026 12:45,Temperature,"87,55 °C",°C,North
+CAP-05,02/04/2026 13:00,Pressure,"3,97 bar",bar,Center
+CAP-06,02/04/2026 13:15,Flow rate,"129,19 m3/h",m3/h,South
+CAP-07,02/04/2026 13:30,Temperature,"62,86 °C",°C,North
+CAP-08,02/04/2026 13:45,Pressure,"7,58 bar",bar,Center
+CAP-09,02/04/2026 14:00,Flow rate,"67,96 m3/h",m3/h,South
+CAP-10,02/04/2026 14:15,Temperature,"87,61 °C",°C,North
+CAP-01,02/04/2026 14:30,Pressure,"5,82 bar",bar,Center
+CAP-02,02/04/2026 14:45,Flow rate,"91,41 m3/h",m3/h,South
+CAP-03,02/04/2026 15:00,Temperature,"100,90 °C",°C,North
+CAP-04,02/04/2026 15:15,Pressure,"4,12 bar",bar,Center
+CAP-05,02/04/2026 15:30,Flow rate,"151,60 m3/h",m3/h,South
+CAP-06,02/04/2026 15:45,Temperature,"20,45 °C",°C,North
+ CAP-07 ,02/04/2026 16:00,Pressure,"7,41 bar",bar,Center
+CAP-08,02/04/2026 16:15,Flow rate,"114,22 m3/h",m3/h,South
+CAP-09,02/04/2026 16:30,Temperature,"82,59 °C",°C,North
+CAP-10,02/04/2026 16:45,Pressure,"5,06 bar",bar,Center
+CAP-01,02/04/2026 17:00,Flow rate,"72,10 m3/h",m3/h,South
+CAP-02,02/04/2026 17:15,Temperature,,°C,North
+CAP-03,02/04/2026 17:30,Pressure,"2,12 bar",bar,Center
+CAP-04,02/04/2026 17:45,Flow rate,"121,87 m3/h",m3/h,South
+CAP-05,02/04/2026 18:00,Temperature,"87,57 °C",°C,North
+CAP-06,02/04/2026 18:15,Pressure ,"2,66 bar",bar,Center
+CAP-07,02/04/2026 18:30,Flow rate,384.0 m3/h,m3/h,South
+CAP-08,02/04/2026 18:45,Temperature,"72,25 °C",°C,North
+CAP-09,02/04/2026 19:00,Pressure,"6,14 bar",bar,Center
+CAP-10,02/04/2026 19:15,Flow rate,"32,27 m3/h",m3/h,South
+CAP-01,02/04/2026 19:30,Temperature,"67,24 °C",°C,North
+CAP-02,02/04/2026 19:45,Pressure,"3,42 bar",bar,Center
+CAP-03,02/04/2026 20:00,Flow rate,"94,42 m3/h",m3/h,South
+ CAP-04 ,02/04/2026 20:15,Temperature,"45,86 °C",°C,North
+CAP-05,02/04/2026 20:30,Pressure,"7,16 bar",bar,Center
+CAP-06,02/04/2026 20:45,Flow rate,"114,55 m3/h",m3/h,South
+CAP-07,02/04/2026 21:00,Temperature,"26,34 °C",°C,North
+CAP-08,02/04/2026 21:15,Pressure,"2,09 bar",bar,Center
+CAP-09,02/04/2026 21:30,Flow rate,"97,32 m3/h",m3/h,South
+CAP-10,02/04/2026 21:45,Temperature,"30,50 °C",°C,North
+CAP-01,02/04/2026 22:00,Pressure,"4,86 bar",bar,Center
+CAP-02,02/04/2026 22:15,Flow rate,"77,29 m3/h",m3/h,South
+CAP-03,02/04/2026 22:30,Temperature,"83,26 °C",°C,North
+CAP-04,02/04/2026 22:45,Pressure,"1,91 bar",bar,Center
+CAP-05,02/04/2026 23:00,Flow rate,"60,54 m3/h",m3/h,South
+CAP-06,02/04/2026 23:15,Temperature,"80,53 °C",°C,North
+CAP-07,02/04/2026 23:30,Pressure,"6,83 bar",bar,Center
+CAP-08,02/04/2026 23:45,Flow rate,"128,66 m3/h",m3/h,South
+CAP-09,03/04/2026 00:00,Temperature,"55,76 °C",°C,North
+CAP-10,03/04/2026 00:15,Pressure,"2,62 bar",bar,Center
+ CAP-01 ,03/04/2026 00:30,Flow rate,"112,97 m3/h",m3/h,South
+CAP-02,03/04/2026 00:45,Temperature,"90,63 °C",°C,North
+CAP-03,03/04/2026 01:00,Pressure,"7,54 bar",bar,Center
+CAP-04,03/04/2026 01:15,Flow rate,"78,90 m3/h",m3/h,South
+CAP-05,03/04/2026 01:30,Temperature ,"104,65 °C",°C,North
+CAP-06,03/04/2026 01:45,Pressure,"3,16 bar",bar,Center
+CAP-07,03/04/2026 02:00,Flow rate,"82,55 m3/h",m3/h,South
+CAP-08,03/04/2026 02:15,Temperature,"64,76 °C",°C,North
+CAP-09,03/04/2026 02:30,Pressure,"2,48 bar",bar,Center
+CAP-09,03/04/2026 02:30,Pressure,"2,48 bar",bar,Center
+CAP-10,03/04/2026 02:45,Flow rate,"32,88 m3/h",m3/h,South
+CAP-01,03/04/2026 03:00,Temperature,"74,28 °C",°C,North
+CAP-02,03/04/2026 03:15,Pressure,"5,74 bar",bar,Center
+CAP-03,03/04/2026 03:30,Flow rate,"117,80 m3/h",m3/h,South
+CAP-04,03/04/2026 03:45,Temperature,ERROR,°C,North
+CAP-05,03/04/2026 04:00,Pressure,"4,43 bar",bar,Center
+CAP-06,03/04/2026 04:15,Flow rate,"55,73 m3/h",m3/h,South
+CAP-07,03/04/2026 04:30,Temperature,"81,69 °C",°C,North
+ CAP-08 ,03/04/2026 04:45,Pressure,"5,60 bar",bar,Center
+CAP-09,03/04/2026 05:00,Flow rate,,m3/h,South
+CAP-10,03/04/2026 05:15,Temperature,"84,48 °C",°C,North
+CAP-01,03/04/2026 05:30,Pressure,"6,77 bar",bar,Center
+CAP-02,03/04/2026 05:45,Flow rate,"155,39 m3/h",m3/h,South
+CAP-03,03/04/2026 06:00,Temperature,"72,99 °C",°C,North
+CAP-04,03/04/2026 06:15,Pressure,"1,76 bar",bar,Center
+CAP-05,03/04/2026 06:30,Flow rate,"41,26 m3/h",m3/h,South
+CAP-06,03/04/2026 06:45,Temperature,"73,96 °C",°C,North
+CAP-07,03/04/2026 07:00,Pressure,"4,12 bar",bar,Center
+CAP-08,03/04/2026 07:15,Flow rate,"133,35 m3/h",m3/h,South
+CAP-09,03/04/2026 07:30,Temperature,"100,02 °C",°C,North
+CAP-10,03/04/2026 07:45,Pressure,"6,51 bar",bar,Center
+CAP-01,03/04/2026 08:00,Flow rate,"153,99 m3/h",m3/h,South
+CAP-02,03/04/2026 08:15,Temperature,"65,22 °C",°C,North
+CAP-03,03/04/2026 08:30,Pressure,"7,91 bar",bar,Center
+CAP-04,03/04/2026 08:45,Flow rate ,"101,59 m3/h",m3/h,South
+ CAP-05 ,03/04/2026 09:00,Temperature,"98,15 °C",°C,North
+CAP-06,03/04/2026 09:15,Pressure,"1,65 bar",bar,Center
+CAP-07,03/04/2026 09:30,Flow rate,"72,06 m3/h",m3/h,South
+CAP-08,03/04/2026 09:45,Temperature,"87,33 °C",°C,North
+CAP-09,03/04/2026 10:00,Pressure,"3,13 bar",bar,Center
+CAP-10,03/04/2026 10:15,Flow rate,"122,54 m3/h",m3/h,South
+CAP-01,03/04/2026 10:30,Temperature,"44,47 °C",°C,North
+CAP-02,03/04/2026 10:45,Pressure,"3,51 bar",bar,Center
+CAP-03,03/04/2026 11:00,Flow rate,"23,10 m3/h",m3/h,South
+CAP-04,03/04/2026 11:15,Temperature,"29,44 °C",°C,North
+CAP-05,03/04/2026 11:30,Pressure,"3,97 bar",bar,Center
+CAP-06,03/04/2026 11:45,Flow rate,"140,56 m3/h",m3/h,South
+CAP-07,03/04/2026 12:00,Temperature,"50,34 °C",°C,North
+CAP-08,03/04/2026 12:15,Pressure,"1,97 bar",bar,Center
+CAP-09,03/04/2026 12:30,Flow rate,"143,65 m3/h",m3/h,South
+CAP-10,03/04/2026 12:45,Temperature,264.0 °C,°C,North
+CAP-01,03/04/2026 13:00,Pressure,"6,17 bar",bar,Center
+ CAP-02 ,03/04/2026 13:15,Flow rate,"158,83 m3/h",m3/h,South
+CAP-03,03/04/2026 13:30,Temperature,"51,41 °C",°C,North
+CAP-04,03/04/2026 13:45,Pressure,"4,49 bar",bar,Center
+CAP-05,03/04/2026 14:00,Flow rate,"117,41 m3/h",m3/h,South
+CAP-06,03/04/2026 14:15,Temperature,"72,00 °C",°C,North
+CAP-07,03/04/2026 14:30,Pressure,"2,82 bar",bar,Center
+CAP-08,03/04/2026 14:45,Flow rate,"148,99 m3/h",m3/h,South
+CAP-09,03/04/2026 15:00,Temperature,"57,75 °C",°C,North
+CAP-10,03/04/2026 15:15,Pressure,"4,09 bar",bar,Center
+CAP-01,03/04/2026 15:30,Flow rate,"121,59 m3/h",m3/h,South
+CAP-02,03/04/2026 15:45,Temperature,"58,72 °C",°C,North
+CAP-03,03/04/2026 16:00,Pressure ,"3,51 bar",bar,Center
+CAP-04,03/04/2026 16:15,Flow rate,"116,23 m3/h",m3/h,South
+CAP-05,03/04/2026 16:30,Temperature,"67,29 °C",°C,North
+CAP-06,03/04/2026 16:45,Pressure,,bar,Center
+CAP-07,03/04/2026 17:00,Flow rate,"41,59 m3/h",m3/h,South
+CAP-08,03/04/2026 17:15,Temperature,"85,19 °C",°C,North
+ CAP-09 ,03/04/2026 17:30,Pressure,"6,71 bar",bar,Center
+CAP-10,03/04/2026 17:45,Flow rate,"22,43 m3/h",m3/h,South
+CAP-01,03/04/2026 18:00,Temperature,"73,78 °C",°C,North
+CAP-02,03/04/2026 18:15,Pressure,"1,51 bar",bar,Center
+CAP-03,03/04/2026 18:30,Flow rate,"155,61 m3/h",m3/h,South
+CAP-04,03/04/2026 18:45,Temperature,"74,64 °C",°C,North
+CAP-05,03/04/2026 19:00,Pressure,ERROR,bar,Center
+CAP-06,03/04/2026 19:15,Flow rate,"100,41 m3/h",m3/h,South
+CAP-07,03/04/2026 19:30,Temperature,"59,49 °C",°C,North
+CAP-08,03/04/2026 19:45,Pressure,"3,50 bar",bar,Center
+CAP-09,03/04/2026 20:00,Flow rate,"61,14 m3/h",m3/h,South
+CAP-10,03/04/2026 20:15,Temperature,"47,18 °C",°C,North
+CAP-01,03/04/2026 20:30,Pressure,"6,55 bar",bar,Center
+CAP-02,03/04/2026 20:45,Flow rate,"56,21 m3/h",m3/h,South
+CAP-03,03/04/2026 21:00,Temperature,"54,82 °C",°C,North
+CAP-04,03/04/2026 21:15,Pressure,"2,64 bar",bar,Center
+CAP-05,03/04/2026 21:30,Flow rate,"61,74 m3/h",m3/h,South
+ CAP-06 ,03/04/2026 21:45,Temperature,"62,96 °C",°C,North
+CAP-07,03/04/2026 22:00,Pressure,"5,53 bar",bar,Center
+CAP-08,03/04/2026 22:15,Flow rate,"137,26 m3/h",m3/h,South
+CAP-09,03/04/2026 22:30,Temperature,"71,51 °C",°C,North
+CAP-10,03/04/2026 22:45,Pressure,"2,77 bar",bar,Center
+CAP-01,03/04/2026 23:00,Flow rate,"88,70 m3/h",m3/h,South
+CAP-02,03/04/2026 23:15,Temperature ,"21,47 °C",°C,North
+CAP-03,03/04/2026 23:30,Pressure,"5,97 bar",bar,Center
+CAP-04,03/04/2026 23:45,Flow rate,"36,44 m3/h",m3/h,South
+CAP-05,04/04/2026 00:00,Temperature,"96,05 °C",°C,North
+CAP-06,04/04/2026 00:15,Pressure,"6,73 bar",bar,Center
+CAP-07,04/04/2026 00:30,Flow rate,"150,78 m3/h",m3/h,South
+CAP-08,04/04/2026 00:45,Temperature,"98,35 °C",°C,North
+CAP-08,04/04/2026 00:45,Temperature,"98,35 °C",°C,North
+CAP-09,04/04/2026 01:00,Pressure,"6,89 bar",bar,Center
+CAP-10,04/04/2026 01:15,Flow rate,"132,43 m3/h",m3/h,South
+CAP-01,04/04/2026 01:30,Temperature,"93,75 °C",°C,North
+CAP-02,04/04/2026 01:45,Pressure,"5,05 bar",bar,Center
+ CAP-03 ,04/04/2026 02:00,Flow rate,"88,26 m3/h",m3/h,South
+CAP-04,04/04/2026 02:15,Temperature,"46,62 °C",°C,North
+CAP-05,04/04/2026 02:30,Pressure,"3,47 bar",bar,Center
+CAP-06,04/04/2026 02:45,Flow rate,"49,87 m3/h",m3/h,South
+CAP-07,04/04/2026 03:00,Temperature,"79,48 °C",°C,North
+CAP-08,04/04/2026 03:15,Pressure,"6,97 bar",bar,Center
+CAP-09,04/04/2026 03:30,Flow rate,"49,05 m3/h",m3/h,South
+CAP-10,04/04/2026 03:45,Temperature,"30,58 °C",°C,North
+CAP-01,04/04/2026 04:00,Pressure,"2,55 bar",bar,Center
+CAP-02,04/04/2026 04:15,Flow rate,"54,62 m3/h",m3/h,South
+CAP-03,04/04/2026 04:30,Temperature,,°C,North
+CAP-04,04/04/2026 04:45,Pressure,"1,52 bar",bar,Center
+CAP-05,04/04/2026 05:00,Flow rate,"98,60 m3/h",m3/h,South
+CAP-06,04/04/2026 05:15,Temperature,"62,74 °C",°C,North
+CAP-07,04/04/2026 05:30,Pressure,"5,22 bar",bar,Center
+CAP-08,04/04/2026 05:45,Flow rate,"143,85 m3/h",m3/h,South
+CAP-09,04/04/2026 06:00,Temperature,"55,89 °C",°C,North
+ CAP-10 ,04/04/2026 06:15,Pressure,"5,55 bar",bar,Center
+CAP-01,04/04/2026 06:30,Flow rate ,"112,38 m3/h",m3/h,South
+CAP-02,04/04/2026 06:45,Temperature,"34,20 °C",°C,North
+CAP-03,04/04/2026 07:00,Pressure,19.2 bar,bar,Center
+CAP-04,04/04/2026 07:15,Flow rate,"122,14 m3/h",m3/h,South
+CAP-05,04/04/2026 07:30,Temperature,"41,95 °C",°C,North
+CAP-06,04/04/2026 07:45,Pressure,"3,71 bar",bar,Center
+CAP-07,04/04/2026 08:00,Flow rate,"110,07 m3/h",m3/h,South
+CAP-08,04/04/2026 08:15,Temperature,"92,61 °C",°C,North
+CAP-09,04/04/2026 08:30,Pressure,"2,10 bar",bar,Center
+CAP-10,04/04/2026 08:45,Flow rate,"95,64 m3/h",m3/h,South
+CAP-01,04/04/2026 09:00,Temperature,"69,65 °C",°C,North
+CAP-02,04/04/2026 09:15,Pressure,"7,26 bar",bar,Center
+CAP-03,04/04/2026 09:30,Flow rate,"54,06 m3/h",m3/h,South
+CAP-04,04/04/2026 09:45,Temperature,"67,12 °C",°C,North
+CAP-05,04/04/2026 10:00,Pressure,"4,24 bar",bar,Center
+CAP-06,04/04/2026 10:15,Flow rate,ERROR,m3/h,South
+ CAP-07 ,04/04/2026 10:30,Temperature,"85,36 °C",°C,North
+CAP-08,04/04/2026 10:45,Pressure,"7,06 bar",bar,Center
+CAP-09,04/04/2026 11:00,Flow rate,"112,45 m3/h",m3/h,South
+CAP-10,04/04/2026 11:15,Temperature,"88,97 °C",°C,North
+CAP-01,04/04/2026 11:30,Pressure,"6,00 bar",bar,Center
+CAP-02,04/04/2026 11:45,Flow rate,"37,96 m3/h",m3/h,South
+CAP-03,04/04/2026 12:00,Temperature,"48,04 °C",°C,North
+CAP-04,04/04/2026 12:15,Pressure,"5,69 bar",bar,Center
+CAP-05,04/04/2026 12:30,Flow rate,"59,78 m3/h",m3/h,South
+CAP-06,04/04/2026 12:45,Temperature,"48,91 °C",°C,North
+CAP-07,04/04/2026 13:00,Pressure,"7,78 bar",bar,Center
+CAP-08,04/04/2026 13:15,Flow rate,"92,13 m3/h",m3/h,South
+CAP-09,04/04/2026 13:30,Temperature,"32,74 °C",°C,North
+CAP-10,04/04/2026 13:45,Pressure ,"1,75 bar",bar,Center
+CAP-01,04/04/2026 14:00,Flow rate,"51,12 m3/h",m3/h,South
+CAP-02,04/04/2026 14:15,Temperature,"41,50 °C",°C,North
+CAP-03,04/04/2026 14:30,Pressure,"5,93 bar",bar,Center
+ CAP-04 ,04/04/2026 14:45,Flow rate,"83,52 m3/h",m3/h,South
+CAP-05,04/04/2026 15:00,Temperature,"72,70 °C",°C,North
+CAP-06,04/04/2026 15:15,Pressure,"2,05 bar",bar,Center
+CAP-07,04/04/2026 15:30,Flow rate,"122,10 m3/h",m3/h,South
+CAP-08,04/04/2026 15:45,Temperature,"86,92 °C",°C,North
+CAP-09,04/04/2026 16:00,Pressure,"7,08 bar",bar,Center
+CAP-10,04/04/2026 16:15,Flow rate,,m3/h,South
+CAP-01,04/04/2026 16:30,Temperature,"109,46 °C",°C,North
+CAP-02,04/04/2026 16:45,Pressure,"6,20 bar",bar,Center
+CAP-03,04/04/2026 17:00,Flow rate,"50,57 m3/h",m3/h,South
+CAP-04,04/04/2026 17:15,Temperature,"102,69 °C",°C,North
+CAP-05,04/04/2026 17:30,Pressure,"5,39 bar",bar,Center
+CAP-06,04/04/2026 17:45,Flow rate,"81,93 m3/h",m3/h,South
+CAP-07,04/04/2026 18:00,Temperature,"59,64 °C",°C,North
+CAP-08,04/04/2026 18:15,Pressure,"7,50 bar",bar,Center
+CAP-09,04/04/2026 18:30,Flow rate,"68,66 m3/h",m3/h,South
+CAP-10,04/04/2026 18:45,Temperature,"73,69 °C",°C,North
+ CAP-01 ,04/04/2026 19:00,Pressure,"6,95 bar",bar,Center
+CAP-02,04/04/2026 19:15,Flow rate,"44,99 m3/h",m3/h,South
+CAP-03,04/04/2026 19:30,Temperature,"80,46 °C",°C,North
+CAP-04,04/04/2026 19:45,Pressure,"5,71 bar",bar,Center
+CAP-05,04/04/2026 20:00,Flow rate,"114,71 m3/h",m3/h,South
+CAP-06,04/04/2026 20:15,Temperature,"75,00 °C",°C,North
+CAP-07,04/04/2026 20:30,Pressure,"7,65 bar",bar,Center
+CAP-08,04/04/2026 20:45,Flow rate,"144,19 m3/h",m3/h,South
+CAP-09,04/04/2026 21:00,Temperature ,"65,49 °C",°C,North
+CAP-10,04/04/2026 21:15,Pressure,"6,94 bar",bar,Center
+CAP-01,04/04/2026 21:30,Flow rate,"56,94 m3/h",m3/h,South
+CAP-02,04/04/2026 21:45,Temperature,"52,65 °C",°C,North
+CAP-03,04/04/2026 22:00,Pressure,"7,51 bar",bar,Center
+CAP-04,04/04/2026 22:15,Flow rate,"53,63 m3/h",m3/h,South
+CAP-05,04/04/2026 22:30,Temperature,"35,00 °C",°C,North
+CAP-06,04/04/2026 22:45,Pressure,"4,03 bar",bar,Center
+CAP-07,04/04/2026 23:00,Flow rate,"48,75 m3/h",m3/h,South
+CAP-07,04/04/2026 23:00,Flow rate,"48,75 m3/h",m3/h,South
+ CAP-08 ,04/04/2026 23:15,Temperature,"99,55 °C",°C,North
+CAP-09,04/04/2026 23:30,Pressure,"2,09 bar",bar,Center
+CAP-10,04/04/2026 23:45,Flow rate,"58,34 m3/h",m3/h,South
+CAP-01,05/04/2026 00:00,Temperature,"48,14 °C",°C,North
+CAP-02,05/04/2026 00:15,Pressure,"4,12 bar",bar,Center
+CAP-03,05/04/2026 00:30,Flow rate,"142,18 m3/h",m3/h,South
+CAP-04,05/04/2026 00:45,Temperature,"60,12 °C",°C,North
+CAP-05,05/04/2026 01:00,Pressure,"5,51 bar",bar,Center
+CAP-06,05/04/2026 01:15,Flow rate,384.0 m3/h,m3/h,South
+CAP-07,05/04/2026 01:30,Temperature,ERROR,°C,North
+CAP-08,05/04/2026 01:45,Pressure,"6,29 bar",bar,Center
+CAP-09,05/04/2026 02:00,Flow rate,"148,10 m3/h",m3/h,South
+CAP-10,05/04/2026 02:15,Temperature,"39,83 °C",°C,North
+CAP-01,05/04/2026 02:30,Pressure,"1,76 bar",bar,Center
+CAP-02,05/04/2026 02:45,Flow rate,"112,09 m3/h",m3/h,South
+CAP-03,05/04/2026 03:00,Temperature,"38,80 °C",°C,North
+CAP-04,05/04/2026 03:15,Pressure,"5,98 bar",bar,Center
+ CAP-05 ,05/04/2026 03:30,Flow rate,"88,79 m3/h",m3/h,South
+CAP-06,05/04/2026 03:45,Temperature,"73,43 °C",°C,North
+CAP-07,05/04/2026 04:00,Pressure,,bar,Center
+CAP-08,05/04/2026 04:15,Flow rate ,"33,47 m3/h",m3/h,South
+CAP-09,05/04/2026 04:30,Temperature,"103,71 °C",°C,North
+CAP-10,05/04/2026 04:45,Pressure,"7,61 bar",bar,Center
+CAP-01,05/04/2026 05:00,Flow rate,"146,36 m3/h",m3/h,South
+CAP-02,05/04/2026 05:15,Temperature,"56,09 °C",°C,North
+CAP-03,05/04/2026 05:30,Pressure,"1,62 bar",bar,Center
+CAP-04,05/04/2026 05:45,Flow rate,"151,25 m3/h",m3/h,South
+CAP-05,05/04/2026 06:00,Temperature,"87,12 °C",°C,North
+CAP-06,05/04/2026 06:15,Pressure,"4,87 bar",bar,Center
+CAP-07,05/04/2026 06:30,Flow rate,"65,26 m3/h",m3/h,South
+CAP-08,05/04/2026 06:45,Temperature,"100,89 °C",°C,North
+CAP-09,05/04/2026 07:00,Pressure,"5,62 bar",bar,Center
+CAP-10,05/04/2026 07:15,Flow rate,"152,55 m3/h",m3/h,South
+CAP-01,05/04/2026 07:30,Temperature,"83,12 °C",°C,North
+ CAP-02 ,05/04/2026 07:45,Pressure,"7,38 bar",bar,Center
+CAP-03,05/04/2026 08:00,Flow rate,"65,57 m3/h",m3/h,South
+CAP-04,05/04/2026 08:15,Temperature,"59,88 °C",°C,North
+CAP-05,05/04/2026 08:30,Pressure,"5,05 bar",bar,Center
+CAP-06,05/04/2026 08:45,Flow rate,"152,56 m3/h",m3/h,South
+CAP-07,05/04/2026 09:00,Temperature,"92,45 °C",°C,North
+CAP-08,05/04/2026 09:15,Pressure,"7,36 bar",bar,Center
+CAP-09,05/04/2026 09:30,Flow rate,"31,33 m3/h",m3/h,South
+CAP-10,05/04/2026 09:45,Temperature,"46,83 °C",°C,North
+CAP-01,05/04/2026 10:00,Pressure,"5,03 bar",bar,Center
+CAP-02,05/04/2026 10:15,Flow rate,"159,99 m3/h",m3/h,South
+CAP-03,05/04/2026 10:30,Temperature,"54,85 °C",°C,North
+CAP-04,05/04/2026 10:45,Pressure,"3,31 bar",bar,Center
+CAP-05,05/04/2026 11:00,Flow rate,"32,34 m3/h",m3/h,South
+CAP-06,05/04/2026 11:15,Temperature,"44,27 °C",°C,North
+CAP-07,05/04/2026 11:30,Pressure ,"4,89 bar",bar,Center
+CAP-08,05/04/2026 11:45,Flow rate,"26,15 m3/h",m3/h,South
+ CAP-09 ,05/04/2026 12:00,Temperature,"39,24 °C",°C,North
+CAP-10,05/04/2026 12:15,Pressure,"3,82 bar",bar,Center
+CAP-01,05/04/2026 12:30,Flow rate,"119,19 m3/h",m3/h,South
+CAP-02,05/04/2026 12:45,Temperature,"97,62 °C",°C,North
+CAP-03,05/04/2026 13:00,Pressure,"7,08 bar",bar,Center
+CAP-04,05/04/2026 13:15,Flow rate,"119,83 m3/h",m3/h,South
+CAP-05,05/04/2026 13:30,Temperature,"66,12 °C",°C,North
+CAP-06,05/04/2026 13:45,Pressure,"7,18 bar",bar,Center
+CAP-07,05/04/2026 14:00,Flow rate,"78,80 m3/h",m3/h,South
+CAP-08,05/04/2026 14:15,Temperature,"95,51 °C",°C,North
+CAP-09,05/04/2026 14:30,Pressure,"7,53 bar",bar,Center
+CAP-10,05/04/2026 14:45,Flow rate,"151,39 m3/h",m3/h,South

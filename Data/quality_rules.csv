@@ -1,0 +1,4 @@
+﻿MeasureType,MinThreshold,MaxThreshold,Unit
+Temperature,20,110,°C
+Pressure,1.5,8.0,bar
+Flow rate,20,160,m3/h
